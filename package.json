@@ -16,5 +16,8 @@
     "url": "https://github.com/RodrigoDev25/teste-primeiro-E2E/issues"
   },
   "homepage": "https://github.com/RodrigoDev25/teste-primeiro-E2E#readme",
-  "description": ""
+  "description": "",
+  "dependencies": {
+    "cypress": "^15.0.0"
+  }
 }

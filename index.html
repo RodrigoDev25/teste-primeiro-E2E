@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+
+<body>
+    <h1>Login</h1>
+    <form id="loginForm">
+        <label for="username">Nome</label>
+        <input id="username" type="text" placeholder="Usuário" required>
+
+        <label for="password">Senha</label>
+        <input id="password" type="password" placeholder="Digite sua senha" required>
+
+        <button id = "submit" type="submit">Entrar</button>
+    </form>
+
+    <p id="message"></p>
+
+    <script>
+        const varForm = document.getElementById("loginForm");
+        varForm.addEventListener("submit", (event) => {
+            event.preventDefault();
+
+            const varMessage = document.getElementById("message")
+
+            const varUserName = document.getElementById("username").value;
+            const varPassword = document.getElementById("password").value;
+
+            if (varUserName === "admin" && varPassword == "admin123") {
+                varMessage.textContent = "Logado!"
+            } else {
+                varMessage.textContent = "Usuário ou senha inválido!"
+            }
+
+        })
+    </script>
+</body>
+
+</html>
